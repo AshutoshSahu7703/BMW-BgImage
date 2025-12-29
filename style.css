@@ -1,0 +1,37 @@
+@font-face{
+    font-family: horror;
+    src: url("./shlop\ rg.otf");
+}
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#box1{
+    background-image: url("https://images.unsplash.com/photo-1702730196060-595e5fba1bd2?q=80&w=2080&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+}
+h1{ margin-left: 500px;
+    margin-top: -50px;
+    padding-top: 35px;
+    font-size: 120px;
+    font-family: horror;
+
+}
+#but{
+    margin-left: 650px;
+    font-size: 50px;
+    margin-top:10px ;
+    background-color: rgb(146, 145, 145);
+    border-radius: 5px;
+    border: 3px solid rgb(50, 19, 19);
+    padding: 5px 35px;
+    font-family: horror;
+}
